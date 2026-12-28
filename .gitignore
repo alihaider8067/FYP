@@ -1,0 +1,27 @@
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!example.env
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build files
+client/dist/
+server/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Playwright
+playwright-report/
+test-results/
+
+# System files
+.DS_Store
+Thumbs.db
